@@ -1,5 +1,4 @@
-import { useState } from 'react';
-import type { MouseEvent } from 'react';
+import { type MouseEvent, useState } from 'react';
 
 import { Icon } from '@mdi/react';
 import {
@@ -15,7 +14,7 @@ import Tooltip from '@mui/material/Tooltip';
 
 import MenuItem from './components/MenuItem';
 
-function Menu() {
+export default function Menu() {
   const [anchorEl, setAnchorEl] = useState<HTMLElement | null>(null);
 
   const open = Boolean(anchorEl);
@@ -99,5 +98,3 @@ function Menu() {
     </>
   );
 }
-
-export default Menu;

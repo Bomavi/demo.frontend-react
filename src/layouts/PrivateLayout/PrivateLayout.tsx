@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+import { type ReactNode } from 'react';
 
 import { Outlet } from 'react-router-dom';
 
@@ -10,11 +10,11 @@ import Container from '@mui/material/Container';
 import Header from 'src/components/Header';
 import Footer from 'src/components/Footer';
 
-interface Props {
+type Props = {
   children?: ReactNode;
-}
+};
 
-function PrivateLayout({ children }: Props) {
+export default function PrivateLayout({ children }: Props) {
   const theme = useTheme();
 
   return (
@@ -38,5 +38,3 @@ function PrivateLayout({ children }: Props) {
     </Box>
   );
 }
-
-export default PrivateLayout;

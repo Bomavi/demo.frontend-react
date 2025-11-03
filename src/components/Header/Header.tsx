@@ -9,7 +9,7 @@ import Container from '@mui/material/Container';
 import Menu from 'src/components/Menu';
 import ThemeSwitcher from 'src/components/ThemeSwitcher';
 
-function Header() {
+export default function Header() {
   return (
     <AppBar
       enableColorOnDark
@@ -38,5 +38,3 @@ function Header() {
     </AppBar>
   );
 }
-
-export default Header;

@@ -1,5 +1,4 @@
-import { useEffect, useState } from 'react';
-import type { SyntheticEvent } from 'react';
+import { type SyntheticEvent, useEffect, useState } from 'react';
 
 import { Link as RouterLink } from 'react-router-dom';
 
@@ -9,7 +8,7 @@ import Tab from '@mui/material/Tab';
 
 import { TABS_LIST } from './constants';
 
-function NavTabs() {
+export default function NavTabs() {
   const [currentTab, setCurrentTab] = useState(0);
 
   const handleTabChange = (_event: SyntheticEvent, value: number) => {
@@ -38,5 +37,3 @@ function NavTabs() {
     </Box>
   );
 }
-
-export default NavTabs;

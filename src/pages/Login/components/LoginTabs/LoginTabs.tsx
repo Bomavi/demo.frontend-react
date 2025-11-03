@@ -1,14 +1,13 @@
-import { memo } from 'react';
+import { memo, type SyntheticEvent } from 'react';
 
 import Box from '@mui/material/Box';
 import Tabs from '@mui/material/Tabs';
 import Tab from '@mui/material/Tab';
 
-interface Props {
+type Props = {
   tabIndex: number;
-  /* eslint-disable-next-line @typescript-eslint/no-empty-object-type */
-  onChange: (e: React.ChangeEvent<{}>, v: number) => void;
-}
+  onChange: (e: SyntheticEvent, v: number) => void;
+};
 
 function LoginTabs({ tabIndex, onChange }: Props) {
   return (

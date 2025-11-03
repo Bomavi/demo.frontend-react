@@ -4,7 +4,7 @@ import Paper from '@mui/material/Paper';
 import GuestForm from './components/GuestForm';
 import LoginForm from './components/LoginForm';
 
-function Login() {
+export default function Login() {
   return (
     <Paper
       elevation={0}
@@ -23,5 +23,3 @@ function Login() {
     </Paper>
   );
 }
-
-export default Login;

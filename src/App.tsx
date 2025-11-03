@@ -8,7 +8,7 @@ import { router } from 'src/router';
 import { useThemeContext } from 'src/context/Theme';
 import { darkTheme, lightTheme } from 'src/utils/themes';
 
-function App() {
+export default function App() {
   const { theme } = useThemeContext();
 
   return (
@@ -20,5 +20,3 @@ function App() {
     </ThemeProvider>
   );
 }
-
-export default App;

@@ -1,10 +1,10 @@
-export interface TasksSearchType {
+export type TasksSearchType = {
   q?: string;
   size?: number;
   page?: number;
-}
+};
 
-export interface TaskSchema {
+export type TaskSchema = {
   _id: string;
   description: string;
   completed: boolean;
@@ -12,15 +12,15 @@ export interface TaskSchema {
   updatedAt: string;
   updateInProgress?: boolean;
   deleteInProgress?: boolean;
-}
+};
 
-export interface TaskCreateSchema {
+export type TaskCreateSchema = {
   description: string;
   completed: boolean;
-}
+};
 
-export interface TaskUpdateSchema {
+export type TaskUpdateSchema = {
   id: string;
   description: string;
   completed: boolean;
-}
+};

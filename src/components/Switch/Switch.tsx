@@ -1,9 +1,7 @@
-import type { SwitchProps } from '@mui/material/Switch';
+import { type SwitchProps } from '@mui/material/Switch';
 
 import { Android12Switch } from './styled';
 
-function Switch(props: SwitchProps) {
+export default function Switch(props: SwitchProps) {
   return <Android12Switch {...props} />;
 }
-
-export default Switch;

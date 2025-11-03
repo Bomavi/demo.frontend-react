@@ -1,18 +1,18 @@
-import type { ReactNode } from 'react';
+import { type ReactNode } from 'react';
 
 import { useNavigate } from 'react-router-dom';
 
 import ListItemIcon from '@mui/material/ListItemIcon';
 import MuiMenuItem from '@mui/material/MenuItem';
 
-interface Props {
+type Props = {
   children: ReactNode;
   icon?: ReactNode;
   to: string;
   onClick?: () => void;
-}
+};
 
-function MenuItem({ children, icon, to, onClick }: Props) {
+export default function MenuItem({ children, icon, to, onClick }: Props) {
   const navigate = useNavigate();
 
   const handleNavigateTo = () => {
@@ -27,5 +27,3 @@ function MenuItem({ children, icon, to, onClick }: Props) {
     </MuiMenuItem>
   );
 }
-
-export default MenuItem;

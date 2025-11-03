@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+import { type ReactNode } from 'react';
 
 import Box from '@mui/material/Box';
 import Paper from '@mui/material/Paper';
@@ -6,13 +6,13 @@ import Typography from '@mui/material/Typography';
 
 import Breadcrumbs from 'src/components/Breadcrumbs';
 
-interface Props {
+type Props = {
   children?: ReactNode;
   tabBar?: ReactNode;
   title?: string;
-}
+};
 
-function PageContent({ children, tabBar, title }: Props) {
+export default function PageContent({ children, tabBar, title }: Props) {
   return (
     <Box>
       <Box sx={{ ml: 1 }}>
@@ -36,5 +36,3 @@ function PageContent({ children, tabBar, title }: Props) {
     </Box>
   );
 }
-
-export default PageContent;

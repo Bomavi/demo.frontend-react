@@ -8,7 +8,7 @@ import PageContent from 'src/components/PageContent';
 
 import NavTabs from './components/NavTabs';
 
-function Profile() {
+export default function Profile() {
   const navigate = useNavigate();
   const matchResult = useMatch('/profile');
   const isProfileRootPage = Boolean(matchResult);
@@ -17,7 +17,7 @@ function Profile() {
     if (isProfileRootPage) {
       navigate('/profile/information');
     }
-  }, [isProfileRootPage]);
+  }, [isProfileRootPage, navigate]);
 
   return (
     <PageContent title="Profile" tabBar={<NavTabs />}>
@@ -27,5 +27,3 @@ function Profile() {
     </PageContent>
   );
 }
-
-export default Profile;

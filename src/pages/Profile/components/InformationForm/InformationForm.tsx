@@ -6,7 +6,7 @@ import Button from '@mui/material/Button';
 
 import Input from 'src/components/Input';
 
-function InformationForm() {
+export default function InformationForm() {
   const [isEditable, setIsEditable] = useState(false);
 
   const handleEditStart = () => {
@@ -61,5 +61,3 @@ function InformationForm() {
     </form>
   );
 }
-
-export default InformationForm;

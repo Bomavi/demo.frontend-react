@@ -3,14 +3,14 @@ import type { Dispatch, FC, PropsWithChildren, SetStateAction } from 'react';
 
 export type Theme = 'light' | 'dark' | 'auto';
 
-export interface ThemeContextResult {
+export type ThemeContextResult = {
   theme: Theme;
   setTheme: Dispatch<SetStateAction<Theme>>;
-}
+};
 
-export interface ThemeProviderProps {
+export type ThemeProviderProps = {
   defaultTheme?: Theme;
-}
+};
 
 export const DEFAULT_THEME: Theme = 'light';
 

@@ -1,14 +1,18 @@
-import cx from 'classnames';
+import clsx from 'clsx';
 
-import type { TooltipProps } from '@mui/material/Tooltip';
+import { type TooltipProps } from '@mui/material/Tooltip';
 
 import { StyledErrorTooltip } from './styled';
 
-function ErrorTooltip({ children, title, ...restProps }: TooltipProps) {
+export default function ErrorTooltip({
+  children,
+  title,
+  ...restProps
+}: TooltipProps) {
   return (
     <StyledErrorTooltip
       arrow
-      className={cx({ withError: !!title })}
+      className={clsx({ withError: !!title })}
       title={title}
       open={!!title}
       {...restProps}
@@ -17,5 +21,3 @@ function ErrorTooltip({ children, title, ...restProps }: TooltipProps) {
     </StyledErrorTooltip>
   );
 }
-
-export default ErrorTooltip;

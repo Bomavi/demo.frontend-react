@@ -1,11 +1,11 @@
-import Icon from '@mdi/react';
+import { Icon } from '@mdi/react';
 import { mdiSecurity } from '@mdi/js';
 
 import Typography from '@mui/material/Typography';
 import Box from '@mui/material/Box';
 import Button from '@mui/material/Button';
 
-function GuestForm() {
+export default function GuestForm() {
   const handleLogin = () => {
     // this.props.login({ isGuest: true });
   };
@@ -41,5 +41,3 @@ function GuestForm() {
     </Box>
   );
 }
-
-export default GuestForm;

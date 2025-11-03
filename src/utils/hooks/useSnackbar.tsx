@@ -1,5 +1,4 @@
-import { useCallback } from 'react';
-import type { ReactNode } from 'react';
+import { type ReactNode, useCallback } from 'react';
 
 import { FormattedMessage, useIntl } from 'react-intl';
 import * as Notistack from 'notistack';
@@ -9,7 +8,7 @@ import IconButton from '@mui/material/IconButton';
 
 import { SNACKBAR } from 'src/utils/constants/app';
 
-interface SnackbarParams {
+type SnackbarParams = {
   message: string;
   persist?: boolean;
   intlValues?: {
@@ -18,22 +17,22 @@ interface SnackbarParams {
   };
   action?: ReactNode;
   autoHideDuration?: number;
-}
+};
 
-interface IntlSnackbarParams extends SnackbarParams {
+type IntlSnackbarParams = SnackbarParams & {
   variant: Notistack.VariantType;
   autoHideDuration?: number;
   resumeHideDuration?: number;
   action?: ReactNode;
-}
+};
 
-interface UseSnackbarResult {
+type UseSnackbarResult = {
   enqueueSnackbar: Notistack.ProviderContext['enqueueSnackbar'];
   showIntlSnackbar: (params: IntlSnackbarParams) => Notistack.SnackbarKey;
   showSuccessSnackbar: (params: SnackbarParams) => Notistack.SnackbarKey;
   showErrorSnackbar: (params: SnackbarParams) => Notistack.SnackbarKey;
   closeSnackbar: Notistack.ProviderContext['closeSnackbar'];
-}
+};
 
 export const useSnackbar = (
   anchorOrigin = SNACKBAR.defaultOptions.anchorOrigin,

@@ -6,7 +6,7 @@ import Tooltip from '@mui/material/Tooltip';
 
 import { useThemeContext } from 'src/context/Theme';
 
-function ThemeSwitcher() {
+export default function ThemeSwitcher() {
   const { theme, setTheme } = useThemeContext();
 
   const inversedTheme = theme === 'light' ? 'dark' : 'light';
@@ -30,5 +30,3 @@ function ThemeSwitcher() {
     </Tooltip>
   );
 }
-
-export default ThemeSwitcher;

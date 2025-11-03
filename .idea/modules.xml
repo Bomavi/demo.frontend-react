@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/demo.react-redux.iml" filepath="$PROJECT_DIR$/.idea/demo.react-redux.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/demo.frontend-react.iml" filepath="$PROJECT_DIR$/.idea/demo.frontend-react.iml" />
     </modules>
   </component>
 </project>

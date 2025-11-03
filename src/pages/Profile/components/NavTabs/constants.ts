@@ -7,4 +7,4 @@ export const TABS_LIST = [
     label: 'Password Change',
     to: '/profile/password',
   },
-];
+] as const;

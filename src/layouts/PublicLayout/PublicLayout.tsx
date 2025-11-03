@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+import { type ReactNode } from 'react';
 
 import { Outlet } from 'react-router-dom';
 
@@ -9,11 +9,11 @@ import Toolbar from '@mui/material/Toolbar';
 import Header from 'src/components/Header';
 import Footer from 'src/components/Footer';
 
-interface Props {
+type Props = {
   children?: ReactNode;
-}
+};
 
-function PublicLayout({ children }: Props) {
+export default function PublicLayout({ children }: Props) {
   const theme = useTheme();
 
   return (
@@ -35,5 +35,3 @@ function PublicLayout({ children }: Props) {
     </Box>
   );
 }
-
-export default PublicLayout;

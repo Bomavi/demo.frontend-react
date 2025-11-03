@@ -1,10 +1,9 @@
-import Box from '@mui/material/Box';
 import Grid from '@mui/material/Grid';
 import Button from '@mui/material/Button';
 
 import PasswordInput from 'src/components/PasswordInput';
 
-function PasswordForm() {
+export default function PasswordForm() {
   const handleSubmit = () => {
     //
   };
@@ -30,5 +29,3 @@ function PasswordForm() {
     </form>
   );
 }
-
-export default PasswordForm;

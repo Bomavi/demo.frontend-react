@@ -1,6 +1,5 @@
 import { styled } from '@mui/material/styles';
-import Switch from '@mui/material/Switch';
-import type { SwitchProps } from '@mui/material/Switch';
+import Switch, { type SwitchProps } from '@mui/material/Switch';
 
 export const Android12Switch = styled(Switch)(({ theme }) => ({
   padding: 8,

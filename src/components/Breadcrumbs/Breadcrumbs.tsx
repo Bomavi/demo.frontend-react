@@ -9,12 +9,12 @@ import MuiBreadcrumbs from '@mui/material/Breadcrumbs';
 
 type ParamsSchema = Record<string, unknown>;
 
-interface MatchSchema {
+type MatchSchema = {
   handle: { crumb: (params: ParamsSchema) => ReactNode };
   params: ParamsSchema;
-}
+};
 
-function Breadcrumbs() {
+export default function Breadcrumbs() {
   const matches = useMatches() as MatchSchema[];
 
   const breadcrumbs = matches
@@ -31,5 +31,3 @@ function Breadcrumbs() {
     </MuiBreadcrumbs>
   );
 }
-
-export default Breadcrumbs;

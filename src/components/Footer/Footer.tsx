@@ -3,7 +3,7 @@ import Typography from '@mui/material/Typography';
 
 const currentYear = new Date().getFullYear();
 
-function Footer() {
+export default function Footer() {
   return (
     <Box
       sx={{
@@ -22,5 +22,3 @@ function Footer() {
     </Box>
   );
 }
-
-export default Footer;

@@ -1,10 +1,10 @@
-import type { PropsWithChildren } from 'react';
+import { type PropsWithChildren } from 'react';
 
 import { Navigate } from 'react-router-dom';
 
 import CircularProgress from '@mui/material/CircularProgress';
 
-function PrivateRoute({ children }: PropsWithChildren) {
+export default function PrivateRoute({ children }: PropsWithChildren) {
   const isAuthenticated = true;
   const isLoaded = true;
   const isLoading = false;
@@ -35,5 +35,3 @@ function PrivateRoute({ children }: PropsWithChildren) {
 
   return <Navigate to="/login" />;
 }
-
-export default PrivateRoute;

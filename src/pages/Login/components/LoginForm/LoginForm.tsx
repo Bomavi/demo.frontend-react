@@ -1,6 +1,6 @@
 import { useState } from 'react';
 
-import Icon from '@mdi/react';
+import { Icon } from '@mdi/react';
 import { mdiLocationEnter } from '@mdi/js';
 
 import Box from '@mui/material/Box';
@@ -11,7 +11,7 @@ import PasswordInput from 'src/components/PasswordInput';
 
 import LoginTabs from '../LoginTabs';
 
-function LoginForm() {
+export default function LoginForm() {
   const [tabIndex, setTabIndex] = useState(0);
   const [username, setUsername] = useState('');
   const [password, setPassword] = useState('');
@@ -122,5 +122,3 @@ function LoginForm() {
     </Box>
   );
 }
-
-export default LoginForm;

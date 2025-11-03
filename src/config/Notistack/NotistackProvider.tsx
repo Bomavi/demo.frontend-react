@@ -1,15 +1,15 @@
-import type { ReactNode } from 'react';
+import { type ReactNode } from 'react';
 
 import { SnackbarProvider } from 'notistack';
 
 import { StyledMaterialDesignContent } from './styled';
 import './styles.css';
 
-interface Props {
+type Props = {
   children: ReactNode;
-}
+};
 
-function NotistackProvider({ children }: Props) {
+export default function NotistackProvider({ children }: Props) {
   return (
     <SnackbarProvider
       dense
@@ -23,5 +23,3 @@ function NotistackProvider({ children }: Props) {
     </SnackbarProvider>
   );
 }
-
-export default NotistackProvider;

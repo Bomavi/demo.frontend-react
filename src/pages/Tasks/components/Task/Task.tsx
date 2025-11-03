@@ -3,7 +3,7 @@ import { useRef, useState } from 'react';
 import { Icon } from '@mdi/react';
 import { mdiCancel, mdiCheck, mdiClose, mdiPencil } from '@mdi/js';
 import { Controller, useForm } from 'react-hook-form';
-import cx from 'classnames';
+import clsx from 'clsx';
 
 import Box from '@mui/material/Box';
 import Checkbox from '@mui/material/Checkbox';
@@ -16,17 +16,17 @@ import { useSnackbar } from 'src/utils/hooks/useSnackbar';
 
 const NAME = 'task';
 
-interface FormData {
+type FormData = {
   task: string;
-}
+};
 
-interface Props {
+type Props = {
   id: string;
   text: string;
   completed: boolean;
-}
+};
 
-function Task({ id, completed, text }: Props) {
+export default function Task({ id, completed, text }: Props) {
   const inputRef = useRef<HTMLInputElement>(null);
 
   const { showSuccessSnackbar, showErrorSnackbar } = useSnackbar();
@@ -141,7 +141,7 @@ function Task({ id, completed, text }: Props) {
               <TodoInput
                 fullWidth
                 autoComplete="off"
-                className={cx('highlightIfDisabled', { editable, completed })}
+                className={clsx('highlightIfDisabled', { editable, completed })}
                 {...field}
                 disabled={!editable}
                 error={!!errors[NAME]?.message}
@@ -164,5 +164,3 @@ function Task({ id, completed, text }: Props) {
     </Box>
   );
 }
-
-export default Task;

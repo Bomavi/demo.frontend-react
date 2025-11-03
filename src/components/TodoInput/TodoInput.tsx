@@ -1,9 +1,7 @@
-import type { OutlinedInputProps } from '@mui/material/OutlinedInput';
+import { type OutlinedInputProps } from '@mui/material/OutlinedInput';
 
 import { StyledOutlinedInput } from './styled';
 
-function TodoInput(props: OutlinedInputProps) {
+export default function TodoInput(props: OutlinedInputProps) {
   return <StyledOutlinedInput {...props} />;
 }
-
-export default TodoInput;

@@ -5,7 +5,7 @@ import FormControlLabel from '@mui/material/FormControlLabel';
 import PageContent from 'src/components/PageContent';
 import Switch from 'src/components/Switch';
 
-function Settings() {
+export default function Settings() {
   return (
     <PageContent title="Settings">
       <Box sx={{ mt: 3 }}>
@@ -35,5 +35,3 @@ function Settings() {
     </PageContent>
   );
 }
-
-export default Settings;

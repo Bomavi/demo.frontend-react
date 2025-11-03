@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { type MouseEvent, useState } from 'react';
 
 import { Icon } from '@mdi/react';
 import { mdiEye, mdiEyeOff } from '@mdi/js';
@@ -7,10 +7,9 @@ import IconButton from '@mui/material/IconButton';
 import InputAdornment from '@mui/material/InputAdornment';
 import Tooltip from '@mui/material/Tooltip';
 
-import Input from 'src/components/Input';
-import type { InputProps } from 'src/components/Input';
+import Input, { type InputProps } from 'src/components/Input';
 
-function PasswordInput(props: InputProps) {
+export default function PasswordInput(props: InputProps) {
   const [showPassword, setShowPassword] = useState(false);
 
   const passwordVisibilityTooltip = showPassword
@@ -21,9 +20,7 @@ function PasswordInput(props: InputProps) {
     setShowPassword((show) => !show);
   };
 
-  const handleMouseDownPassword = (
-    event: React.MouseEvent<HTMLButtonElement>,
-  ) => {
+  const handleMouseDownPassword = (event: MouseEvent<HTMLButtonElement>) => {
     event.preventDefault();
   };
 
@@ -50,5 +47,3 @@ function PasswordInput(props: InputProps) {
     />
   );
 }
-
-export default PasswordInput;

@@ -9,11 +9,11 @@ import { StyledOutlinedInput } from './styled';
 
 const NAME = 'task';
 
-interface FormData {
+type FormData = {
   task: string;
-}
+};
 
-function TasksCreator() {
+export default function TasksCreator() {
   const {
     register,
     formState: { errors },
@@ -67,5 +67,3 @@ function TasksCreator() {
     </Box>
   );
 }
-
-export default TasksCreator;
